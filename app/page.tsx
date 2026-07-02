@@ -1,65 +1,98 @@
-import Image from "next/image";
+import BrandCard from "./ui/brand-card";
+import FeatureCard from "./ui/feature-card";
+import Hero from "./ui/hero";
+import InsightCard from "./ui/insigh-card";
+import Nav from "./ui/nav";
+import PersonCard from "./ui/person-card";
+import Stepper from "./ui/stepper";
+import SuccessCard from "./ui/success-card";
+import Summary from "./ui/summary";
+import { FEATURED_WORKS, INSIGHTS, PERSONS, SERVICES } from "./utils/app.const";
 
 export default function Home() {
-  return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+  return(
+    <>
+      <div className="bg-white">
+        <Nav/>
+        <div className="px-16">
+          <Hero/>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+        <div className="w-full   bg-[#F9f9f9] p-16">
+          <div className="mt-16 mb-24">
+            <p className = "font-bold text-5xl text-[#141B2B] mb-6">Integrated Creative Solutions</p>
+            <p className = "text-[#464555] text-xl font-normal max-w-2xl leading-8 mb-16">
+              We offer a holistic approach to digital transformation, ensuring every
+              touchpoint reflects your brand's core values.
+            </p>
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+              {SERVICES.map((service,index) => (
+                <BrandCard key = {index} service = {service}/>
+              ))}
+            </div>
+          </div>
+
+          <div>
+            <p className="font-bold text-5xl text-[#141B2B] mb-6">Featured Work</p>
+            <div className="flex items-center justify-between">
+              <p className="text-[#464555] text-xl font-normal max-w-2xl leading-8 mb-16">
+                Explore a selection of our recent projects across diverse industries.
+              </p>
+              <a href="#" className="inline-flex items-center text-sm font-semibold
+               text-[#3525CD] hover:text-[#24189E] hover:underline hover:underline-offset-4 transition duration-200 gap-2 cursor-pointer">
+                View All Projects
+                <img src="images/violet-arrow.svg" alt="Arrow" />
+              </a>
+            </div>
+            
+          </div>
+          <div className="mb-16">
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-16">
+              {FEATURED_WORKS.map((feature,index) => (
+                <div key = {index} className={index === 1 ? 'lg:mt-16' : ''}>
+                  <FeatureCard  feature = {feature}/>
+                </div>
+              ))}
+            </div>
+          </div>
+          <div className="mb-16">
+            <Stepper/>
+          </div>
+          <div >
+            <Summary/>
+          </div>
+          <div>
+            <SuccessCard/>
+          </div>
+          <div className="">
+            <p className = "text-center font-bold text-5xl text-[#141B2B] mb-6">
+              The Minds Behind the Work</p>
+            <p className="text-center text-[#464555] text-xl font-normal  leading-8">
+              A collective of thinkers, designers, and engineers dedicated to your vision.
+            </p>
+            <div className="w-full grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-16 mt-16">
+              {PERSONS.map((person, index) => (
+                <PersonCard key={index} person={person} />
+              ))}
+            </div>
+          </div>
+          <div className="my-24 ">
+            <div className="flex items-center justify-between">
+              <p className ="text-5xl font-bold text-[#141B2B]">Latest Insights</p>
+              <p className="text-[#3525CD] hover:text-[#24189E] text-sm font-semibold cursor-pointer">
+                Browse Journal</p>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-16 mt-16">
+              {INSIGHTS.map((insight, index) => (
+                <InsightCard key={index} insight={insight} />
+              ))}
+            </div>
+            
+          </div>
+          
         </div>
-      </main>
-    </div>
-  );
+        
+      </div>
+      
+    </>
+  )
 }
