@@ -1,4 +1,5 @@
-import { Insight } from "../interfaces/studio.model"
+import { Insight } from "@/app/interfaces/studio.model"
+
 
 interface InsightCardProps {
     insight : Insight

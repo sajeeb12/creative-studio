@@ -1,4 +1,5 @@
-import { ROADMAP_STEPS } from "../utils/app.const";
+import { ROADMAP_STEPS } from "@/app/utils/app.const";
+
 
 export default function Stepper() {
   return (

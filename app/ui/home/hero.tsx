@@ -1,4 +1,4 @@
-import { CLIENTS_IMG } from "../utils/app.const";
+import { CLIENTS_IMG } from "../../utils/app.const";
 import Client from "./client";
 
 export default function Hero(){

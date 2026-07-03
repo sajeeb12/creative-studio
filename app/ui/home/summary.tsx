@@ -1,4 +1,5 @@
-import { SUMMARY_POINTS } from "../utils/app.const";
+import { SUMMARY_POINTS } from "@/app/utils/app.const";
+
 
 export default function Summary(){
     return(

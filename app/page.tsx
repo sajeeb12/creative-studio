@@ -1,14 +1,14 @@
-import BrandCard from "./ui/brand-card";
-import FeatureCard from "./ui/feature-card";
-import Footer from "./ui/footer";
-import Hero from "./ui/hero";
-import InsightCard from "./ui/insigh-card";
+import Footer from "./ui/core/footer";
+import Hero from "./ui/home/hero";
+import BrandCard from "./ui/home/brand-card";
 import Nav from "./ui/nav";
-import PersonCard from "./ui/person-card";
-import Stepper from "./ui/stepper";
-import SuccessCard from "./ui/success-card";
-import Summary from "./ui/summary";
 import { FEATURED_WORKS, INSIGHTS, PERSONS, SERVICES } from "./utils/app.const";
+import FeatureCard from "./ui/home/feature-card";
+import Stepper from "./ui/home/stepper";
+import Summary from "./ui/home/summary";
+import SuccessCard from "./ui/home/success-card";
+import InsightCard from "./ui/home/insigh-card";
+import PersonCard from "./ui/home/person-card";
 
 export default function Home() {
   return(
