@@ -1,4 +1,4 @@
-import { Person } from "../interfaces/studio.model"
+import { Person } from "@/app/interfaces/studio.model"
 
 interface PersonCardProps{
     person:Person

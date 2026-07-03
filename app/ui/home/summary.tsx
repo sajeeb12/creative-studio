@@ -1,6 +1,5 @@
 import { SUMMARY_POINTS } from "@/app/utils/app.const";
 
-
 export default function Summary(){
     return(
         <div className=" py-16 bg-[#3525CD]">

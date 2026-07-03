@@ -1,7 +1,7 @@
 import Footer from "./ui/core/footer";
 import Hero from "./ui/home/hero";
 import BrandCard from "./ui/home/brand-card";
-import Nav from "./ui/nav";
+import Nav from "./ui/core/nav";
 import { FEATURED_WORKS, INSIGHTS, PERSONS, SERVICES } from "./utils/app.const";
 import FeatureCard from "./ui/home/feature-card";
 import Stepper from "./ui/home/stepper";

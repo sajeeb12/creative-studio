@@ -1,4 +1,4 @@
-import { Service } from "../interfaces/studio.model"
+import { Service } from "@/app/interfaces/studio.model"
 
 interface BrandCardProps{
     service : Service

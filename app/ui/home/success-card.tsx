@@ -1,6 +1,5 @@
 import { SUCCESS_STORIES } from "@/app/utils/app.const";
 
-
 export default function SuccessCard(){
     return(
         <div className="">

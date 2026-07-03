@@ -1,4 +1,4 @@
-import { FeaturedWork } from "../interfaces/studio.model"
+import { FeaturedWork } from "@/app/interfaces/studio.model"
 
 interface FeatureCardProps{
     feature : FeaturedWork
