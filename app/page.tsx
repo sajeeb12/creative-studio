@@ -1,5 +1,6 @@
 import BrandCard from "./ui/brand-card";
 import FeatureCard from "./ui/feature-card";
+import Footer from "./ui/footer";
 import Hero from "./ui/hero";
 import InsightCard from "./ui/insigh-card";
 import Nav from "./ui/nav";
@@ -75,7 +76,8 @@ export default function Home() {
               ))}
             </div>
           </div>
-          <div className="my-24 ">
+        </div>
+        <div className="py-16 my-8 bg-white px-16">
             <div className="flex items-center justify-between">
               <p className ="text-5xl font-bold text-[#141B2B]">Latest Insights</p>
               <p className="text-[#3525CD] hover:text-[#24189E] text-sm font-semibold cursor-pointer">
@@ -87,8 +89,24 @@ export default function Home() {
               ))}
             </div>
             
-          </div>
-          
+        </div>
+        <div className="bg-[#F9f9f9] py-16 px-16 flex items-center justify-center">
+              <div className="max-w-4xl bg-[#E1E8FD] rounded-4xl p-24 flex flex-col items-center">
+                <p className="font-extrabold text-7xl leading-20 text-[#141B2B] text-center mb-6">
+                  Ready to Start Your Project
+                </p>
+                <p className="text-center text-xl leading-8 font-normal text-[#464555] mb-16">
+                    Let's collaborate to build something extraordinary. 
+                    Our team is ready to turn your vision into digital reality.
+                </p>
+                <button className="text-[#FFD2BD] rounded-md text-sm font-semibold text-center
+                 px-24 py-4 bg-[#A04500] cursor-pointer">
+                  Get in touch
+                </button>
+            </div>
+        </div>
+        <div>
+          <Footer/>
         </div>
         
       </div>
