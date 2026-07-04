@@ -1,7 +1,5 @@
-import Footer from "./ui/core/footer";
 import Hero from "./ui/home/hero";
 import BrandCard from "./ui/home/brand-card";
-import Nav from "./ui/core/nav";
 import { FEATURED_WORKS, INSIGHTS, PERSONS, SERVICES } from "./utils/app.const";
 import FeatureCard from "./ui/home/feature-card";
 import Stepper from "./ui/home/stepper";
@@ -9,12 +7,16 @@ import Summary from "./ui/home/summary";
 import SuccessCard from "./ui/home/success-card";
 import InsightCard from "./ui/home/insigh-card";
 import PersonCard from "./ui/home/person-card";
+import { Metadata } from "next";
+
+export const metadata : Metadata = {
+    title:'Creative Studio'
+}
 
 export default function Home() {
   return(
     <>
       <div className="bg-white">
-        <Nav/>
         <div className="px-16">
           <Hero/>
         </div>
@@ -105,12 +107,7 @@ export default function Home() {
                 </button>
             </div>
         </div>
-        <div>
-          <Footer/>
-        </div>
-        
       </div>
-      
     </>
   )
 }
