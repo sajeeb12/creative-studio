@@ -10,7 +10,7 @@ export async function GET(){
     }catch(error){
         console.log("error fetching Data",error)
         return NextResponse.json(
-            { error: "Failed to fetch projects" },
+            { error: "Failed to fetch new projects" },
             { status: 500 }
         );
     }
